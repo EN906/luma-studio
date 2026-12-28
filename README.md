@@ -2,7 +2,7 @@
 
 **[開啟中文版](https://luma-en906.idealhymn4096.chatgpt.site/?lang=zh)　·　[Open in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en)**
 
-[繁體中文使用指南](#繁體中文)　|　[English guide](#english)　|　[回報問題 · Issues](https://github.com/EN906/luma-studio/issues)
+[中文使用指南](#中文)　|　[English guide](#english)　|　[回報問題 · Issues](https://github.com/EN906/luma-studio/issues)
 
 Luma 映室是為 iPhone 設計的網頁相片編輯器。可以替街景套用底片色調、修復望遠照片中的細節，或只圈選一小片水面調整倒影。照片在裝置上處理，可直接從 Safari 加到主畫面。
 
@@ -16,13 +16,13 @@ This repository hosts the guide, links and issue tracker. Development has moved 
 
 ---
 
-## 繁體中文
+## 中文
 
 [第一次使用](#第一次使用) · [預覽與比較](#預覽與比較) · [調色](#調色與風格) · [望遠](#數位放大修復) · [水面與倒影](#水面與倒影) · [玻璃與白平衡](#玻璃反光與白平衡) · [散景](#散景與對焦) · [相框與文字](#相框文字與浮水印) · [批次](#配方與批次編輯) · [輸出](#原尺寸輸出與儲存) · [離線](#離線使用與更新) · [常見問題](#常見問題) · [隱私與授權](#隱私與授權)
 
 ### 第一次使用
 
-1. 用 iPhone 的 Safari 開啟 [Luma 映室](https://luma-en906.idealhymn4096.chatgpt.site/)。想從主畫面開啟，點「分享」後選「加入主畫面」。如果看到「以網頁 App 打開」，保持開啟再點「加入」。
+1. 用 iPhone 的 Safari/Google 開啟 [Luma 映室](https://luma-en906.idealhymn4096.chatgpt.site/)。想從主畫面開啟，點「分享」後選「加入主畫面」。如果看到「以網頁 App 打開」，保持開啟再點「加入」。
 2. 首頁的海岸列車是示範圖，拍攝參數僅供排版參考。可以先試濾鏡，想存成品時請點「匯入照片」，從相簿選一張或多張原始照片。
 3. 先在「修復」校正偏色或處理模糊，再到「風格」選底色、「濾鏡」挑效果、「調整」微調明暗。這些步驟都能跳過，新照片預設不加框。
 4. 到「輸出」確認像素尺寸和格式，點「輸出這張」。成品出現後再點「存到相簿」，從分享選單選「儲存影像」。
@@ -161,7 +161,7 @@ Luma 映室由 EN906 維護。網頁版沿用照片調校的影像處理核心�
 
 ### Quick start
 
-1. Open [Luma Studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
+1. Open [Luma Studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari/Google on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
 2. Try a look on the sample coastal train. The image is generated and the camera settings are examples. Tap **Import photos** to edit and save your own pictures. Start with originals from your photo library when possible.
 3. Use **Fix** for color casts or soft details. Choose a base in **Style**, try a look in **Filters**, then fine-tune the light in **Adjust**. Skip any step you don’t need. New photos start without a frame.
 4. Check the pixel dimensions and format in **Export**. Tap **Export photo**, then **Save to Photos** and **Save Image** in the share sheet.
