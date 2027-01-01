@@ -99,7 +99,7 @@ Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀
 - **AI 補的細節是推測的**　人名、門牌和數字請對照原圖。
 - **全白的地方救不回來**　天空或水面過曝後，細節已經不在檔案裡。
 - **HDR 預設不沿用**　調色後沿用原圖的 HDR，可能讓亮度和新色調對不起來。
-- **配方不會同步**　配方存在目前的瀏覽器或 App，換裝置要重新建立。
+- **搬移配方**　配方保存在目前的瀏覽器或 App。換網址或裝置前，開啟「我的配方」並按「匯出全部配方」。到新環境按「匯入配方」，選取先前儲存的 JSON 檔。
 
 ### 版本紀錄
 
@@ -182,7 +182,7 @@ The [user guide](guide-en.md) covers every tool, including a [full water example
 - **AI detail is a guess.** Check names, street numbers and digits against the original.
 - **Blown highlights stay blown.** Detail lost in a white sky or water is no longer in the file.
 - **HDR is off by default after editing.** Carrying over the original HDR data can make the brightness clash with the new colors.
-- **Recipes do not sync.** They stay in the browser or app where you saved them.
+- **Moving recipes.** Recipes stay in the current browser or app. Before changing devices or web addresses, open **My recipes** and choose **Export all**. In the new editor, choose **Import recipes** and select the saved JSON file.
 
 ### Version history
 
