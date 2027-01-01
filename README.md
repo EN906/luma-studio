@@ -51,13 +51,14 @@ Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀
 | --- | --- |
 | 改整體色調<br>「風格」「濾鏡」 | 14 種風格、26 款模擬相機與底片的濾鏡，強度可調，也能依場景明暗自動微調 |
 | 細調光線與顏色<br>「調整」 | 曝光、對比、飽和度、色溫和色彩分級，天空與地面可以分開調 |
+| 讓燈光放出星芒<br>「星芒」 | 自動尋找小圓燈，也可以自己點選。光芒 4 到 12 道，每盞燈能單獨換色 |
 | 修復數位放大拍糊的照片<br>「修復」 | 保真、文字保真、自然、極限望遠四種模式，前兩種不使用 AI |
 | 處理玻璃反光<br>「修復」 | 先自動去反光，剩下的倒影再用手塗掉 |
 | 校正偏色和灰霧<br>「修復」 | 自動白平衡、點選灰白物體校正、膚色取樣、去霧 |
 | 整理湖面與倒影<br>「水面」 | 壓低亮斑、柔化水波或加上倒影，每張最多四層，可以避開船和岸邊 |
 | 讓背景模糊<br>「散景」 | 點選主體，模擬光圈從 f/0.95 到 f/16，邊緣可用筆刷修正 |
 | 加上拍攝參數<br>「照片」「相框」「文字」「浮水印」 | 六款相框，也可以不加框、只放浮水印 |
-| 一次整理多張<br>「照片」「我的配方」 | 一次最多 30 張，常用的調法可存成配方，最多 24 組 |
+| 一次整理多張<br>「照片」「我的配方」 | 一次最多 30 張。常用的調法可存成配方，最多 24 組，也能匯出成檔案 |
 | 存檔<br>「輸出」 | JPG 或 PNG，預設原尺寸，可分別決定要不要寫入拍攝資訊和位置 |
 
 編輯時可以按住看原圖、左右拖動比較前後，也能把預覽放大到 8 倍檢查細節。介面有繁體中文和英文，深色、淺色都可以。
@@ -77,13 +78,16 @@ Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀
 3. 在底部工具列左右滑動，選要用的分頁。每一步都可以跳過。
 4. 到「輸出」點「輸出這張」，再點「存到相簿」，從分享選單選「儲存影像」。
 
+Android 安裝檔會放在 [Releases](https://github.com/EN906/luma-studio/releases)，步驟見[使用手冊](guide-zh-TW.md#離線使用與更新)。
+
 ### 裝置與需求
 
 | 項目 | 說明 |
 | --- | --- |
 | iPhone | 用 Safari 開啟，可以加入主畫面 |
+| Android | 安裝版適用 Android 10 以上，檔案會放在 [Releases](https://github.com/EN906/luma-studio/releases)。模型已內建，不申請網路權限 |
 | AI 功能 | 需要支援 WebGL 2。不支援時，望遠修復仍可用「保真」和「文字保真」 |
-| 離線 | 先連網開過一次。要離線使用景深、玻璃反光和局部填補，先在設定下載模型，共約 65 MB |
+| 離線 | 網頁版先連網開過一次。要離線使用景深、玻璃反光和局部填補，先在設定下載模型，共約 65 MB |
 
 ### 照片與隱私
 
@@ -103,6 +107,7 @@ Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀
 
 ### 版本紀錄
 
+- **1.4.0**　2027-01-01　配方可以匯出和匯入。極暗的夜空套用濾鏡後不再偏綠。自動星芒會略過長方形窗戶。
 - **1.2.0**　2026-12-29　「水面」從「修復」移出，成為獨立分頁。還原修復時會保留水面圖層。
 - **1.1**　2026-12-28　以 Luma 映室的名稱公開，附中英文使用說明。
 
@@ -134,13 +139,14 @@ Fix one thing and stop there, or go from repair to color to a finished frame. Ne
 | --- | --- |
 | Change the overall look<br>**Style**, **Filters** | 14 styles and 26 looks modeled on cameras and film, with adjustable strength that can adapt to the scene |
 | Fine-tune light and color<br>**Adjust** | Exposure, contrast, saturation, temperature and color grading, with separate controls for sky and land |
+| Add starbursts to lights<br>**Starburst** | Finds small round lights, or tap the ones you want. Choose 4 to 12 rays and recolor each light |
 | Repair a soft digital zoom shot<br>**Fix** | Four modes: Faithful, Text, Natural and Extreme zoom. The first two use no AI |
 | Deal with reflections in glass<br>**Fix** | Start with automatic removal, then paint out what remains |
 | Correct color casts and haze<br>**Fix** | Automatic white balance, sampling from a gray or white object or from skin, and dehaze |
 | Work on water<br>**Water** | Reduce glare, smooth waves or add a reflection. Up to four layers per photo, with masks for boats and shorelines |
 | Blur the background<br>**Blur** | Tap the subject and set a simulated aperture from f/0.95 to f/16. Correct the edges with a brush |
 | Add camera settings<br>**Photo**, **Frame**, **Text**, **Mark** | Six frames, or a watermark without a frame |
-| Edit several photos<br>**Photo**, **Recipes** | Up to 30 photos at a time and up to 24 saved recipes |
+| Edit several photos<br>**Photo**, **Recipes** | Up to 30 photos at a time and up to 24 saved recipes, which you can export as a file |
 | Save<br>**Export** | JPG or PNG at full size by default. Choose separately whether to keep shooting details and location |
 
 Hold to see the original, drag a divider to compare, or zoom the preview up to 8× to check details. The interface comes in English and Traditional Chinese, in dark and light.
@@ -160,13 +166,16 @@ The [user guide](guide-en.md) covers every tool, including a [full water example
 3. Swipe the bottom toolbar to find a tool. Skip any step you don’t need.
 4. In Export, tap Export photo, then Save to Photos, and choose Save Image in the share sheet.
 
+Android builds are posted in [Releases](https://github.com/EN906/luma-studio/releases). See the [user guide](guide-en.md#offline-use-and-updates) for the steps.
+
 ### Devices and requirements
 
 | Item | Details |
 | --- | --- |
 | iPhone | Opens in Safari and can be added to the Home Screen |
+| Android | The app needs Android 10 or later and is posted in [Releases](https://github.com/EN906/luma-studio/releases). Models are included and it asks for no network permission |
 | AI tools | Need WebGL 2. Without it, Faithful and Text still work for zoom repair |
-| Offline | Open Luma online once. To use depth, glass and fill tools offline, download the models in settings, about 65 MB in total |
+| Offline | Open the web edition online once. To use depth, glass and fill tools offline, download the models in settings, about 65 MB in total |
 
 ### Photos and privacy
 
@@ -186,6 +195,7 @@ The [user guide](guide-en.md) covers every tool, including a [full water example
 
 ### Version history
 
+- **1.4.0**, January 1, 2027. Recipes can be exported and imported. Very dark skies no longer turn green under a filter. Automatic starbursts skip rectangular windows.
 - **1.2.0**, December 29, 2026. Water moved out of Fix and became its own tab. Resetting repairs leaves the water layers in place.
 - **1.1**, December 28, 2026. First release under the Luma Studio name, with guides in Chinese and English.
 

@@ -2,9 +2,9 @@
 
 [Open Luma](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) · [Project home](README.md) · [繁體中文](guide-zh-TW.md)
 
-Start with a single photo or jump straight to a tool. On a narrow screen, swipe the bottom toolbar sideways to reach all 11 tabs.
+Start with a single photo or jump straight to a tool. On a narrow screen, swipe the bottom toolbar sideways to reach all 12 tabs.
 
-[Quick start](#quick-start) · [Preview](#preview-and-compare) · [Color](#color-and-style) · [Zoom](#digital-zoom-repair) · [Water](#water-and-reflections) · [Glass](#glass-and-white-balance) · [Blur](#blur-and-focus) · [Frames](#frames-text-and-watermarks) · [Batch editing](#recipes-and-batch-editing) · [Export](#full-resolution-export) · [Offline](#offline-use-and-updates) · [Troubleshooting](#troubleshooting) · [Privacy](#privacy-and-credits)
+[Quick start](#quick-start) · [Preview](#preview-and-compare) · [Color](#color-and-style) · [Zoom](#digital-zoom-repair) · [Starburst](#starburst) · [Water](#water-and-reflections) · [Glass](#glass-and-white-balance) · [Blur](#blur-and-focus) · [Frames](#frames-text-and-watermarks) · [Batch editing](#recipes-and-batch-editing) · [Export](#full-resolution-export) · [Offline](#offline-use-and-updates) · [Troubleshooting](#troubleshooting) · [Privacy](#privacy-and-credits)
 
 ## Quick start
 
@@ -58,9 +58,27 @@ Open **Fix** and find **Digital zoom repair**. Choose a mode, select **Tap a sub
 
 **Repair scale** describes the scale of blur being treated. For a photo shot at 10× or 25×, start with the scale Luma suggests. For colored speckles in shadows, start with **Color noise**. You can limit AI processing to the subject. **Check names, street numbers and other critical text against the original.** If a stroke has disappeared, the model may guess it incorrectly.
 
+## Starburst
+
+**Starburst** sits between **Style** and **Water**. It adds rays to streetlights, headlights and other bright points. Choose a ray count to turn it on, and Luma looks for lights automatically.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| Auto-detect lights | Finds small, isolated round lights against darker surroundings and skips rectangular windows | On |
+| Sensitivity | Higher values find more lights, with more wrong picks | 42% |
+| Pick lights | Tap the photo to add or remove a star, up to 32 by hand | None |
+| Individual light colors | Choose a color, tap **Recolor light**, then tap a light that already has a star | Automatic |
+| Rays | 4, 6, 8, 10 or 12 | 8 |
+| Intensity, Length | Brightness and reach of the rays | 70%, 51% |
+| Rotation | −45° to 45° | 0° |
+
+**A light you want has no star.** Auto-detection can miss large bulbs, or streetlights next to railings and leaves. Tap **Pick lights**, then tap the light. To keep only your own picks, turn off **Auto-detect lights**.
+
+**A window has a star.** A distant window only a few pixels wide can pass for a light. Tap **Pick lights**, then tap the star to remove it.
+
 ## Water and reflections
 
-Open [Water](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en&tab=water) between **Style** and **Fix**. Choose an area, then an effect. A turquoise overlay shows the selection during editing and disappears when you finish.
+Open [Water](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en&tab=water) between **Starburst** and **Fix**. Choose an area, then an effect. A turquoise overlay shows the selection during editing and disappears when you finish.
 
 - **Shore** works well for a level shoreline. Select an effect, then tap the waterline. The effect applies below it. Paint to add areas or erase to protect a boat or pier. Moving the line keeps your marks.
 - **Local** suits winding rivers and puddles. Trace an area with **Lasso** and release to fill it, or use **Paint** for small details. An empty selection changes no pixels. Use **Undo stroke** for the last mark or **Clear marks** to start over on this layer.
@@ -114,7 +132,9 @@ Open **Blur** and tap the subject you want to keep sharp. The simulated aperture
 
 ## Recipes and batch editing
 
-Tap the bookmark, give your recipe a name and save it. You can keep up to 24 recipes on this device. Tap a recipe name to apply it to another photo. Recipes include the filter, adjustments and style. They leave photos, text and masks out.
+Tap the bookmark, give your recipe a name and save it. You can keep up to 24 recipes on this device. Tap a recipe name to apply it to another photo. Recipes include the filter, adjustments, style and starburst settings. They leave out photos, text, masks, hand-picked lights and individual light colors.
+
+**Move recipes to another device or address.** In **My recipes**, tap **Export all** and keep the JSON file. In the new place, open **My recipes**, tap **Import recipes** and choose the file. Duplicates are skipped. The web edition and the Android app use the same format. Android saves the file in Download/Luma.
 
 Add up to 30 photos and tap thumbnails to switch between them. Each keeps its edits during the session. In **Photo**, use the multi-photo option to copy the current adjustments to the other images. Water selections and glass fills stay with their own photos. Review each image after copying. For color alone, use a recipe.
 
@@ -140,7 +160,9 @@ On iPhone, tap **Save to Photos** and choose **Save Image**. For multiple result
 
 ## Offline use and updates
 
-**Android app**　This project page does not offer a download at the moment. These notes are for people who already have the app. Use Android 10 or later with an updated Android System WebView. Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Luma. Models are bundled with the app. The network setup below applies to the web edition.
+**Android app**　Needs Android 10 or later. Builds are posted in [Releases](https://github.com/EN906/luma-studio/releases). Download the APK, open it and follow the prompts to allow the install. Installing over an older version keeps your recipes and settings. Keep Android System WebView updated.
+
+Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Luma. Models are bundled and the app asks for no network permission. The network setup below applies to the web edition.
 
 **Web edition**　Open Luma while connected and look in Studio settings for **Essential tools are available offline**. If you launch from the Home Screen, check there too. Save Depth, Reflection and Inpainting individually or choose **Save models offline** for all three, about 65 MB in total. Wait until each row says **Saved**.
 
@@ -148,13 +170,13 @@ AI zoom, depth and glass models need WebGL 2. The browser can clear cached files
 
 ## Troubleshooting
 
-- **Water still under Fix?** Save your work, then reopen Luma online. Swipe the bottom toolbar to find Water beside Style. Check for version 1.2.0 or later at the bottom of Studio settings.
+- **Water still under Fix?** Save your work, then reopen Luma online. Swipe the bottom toolbar to find Water beside Starburst. Check for version 1.2.0 or later at the bottom of Studio settings.
 
 - **No export button?** The sample is for trying effects. Import your own picture to see **Export photo**.
 - **A result looks soft?** Compare the saved dimensions with the export settings. If they match, turn off smoothing, glow, blur and noise reduction one at a time. If only a shared copy looks soft, check the file from before it was sent.
 - **No local reflection?** Check that the right layer is visible, its mix is above zero and part of the selection lies below the reflection axis.
 - **Import or AI unavailable?** Image support depends on browser decoding. Try JPG or PNG. Download models while online, or use Faithful or Text for zoom repair without AI.
-- **Missing recipes?** Recipes stay in the browser or app where you saved them. They do not sync across devices, browsers or earlier products.
+- **Missing recipes?** Recipes stay in the browser or app where you saved them. They do not sync on their own. Export them from the old device and import them on the new one. See [Recipes and batch editing](#recipes-and-batch-editing).
 
 ## Privacy and credits
 
