@@ -6,7 +6,7 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 
 [Quick start](#quick-start) · [Preview](#preview-and-compare) · [Color](#color-and-style) · [Zoom](#digital-zoom-repair) · [Water](#water-and-reflections) · [Glass](#glass-and-white-balance) · [Blur](#blur-and-focus) · [Frames](#frames-text-and-watermarks) · [Batch editing](#recipes-and-batch-editing) · [Export](#full-resolution-export) · [Offline](#offline-use-and-updates) · [Troubleshooting](#troubleshooting) · [Privacy](#privacy-and-credits)
 
-### Quick start
+## Quick start
 
 1. Open [Luma Studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
 2. Try a look on the sample coastal train. The image is generated and the camera settings are examples. Tap **Import photos** to edit and save your own pictures. Start with originals from your photo library when possible.
@@ -15,13 +15,13 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 
 **Language and appearance**　Tap the gear to open **Studio settings**. Dark, Light and System take effect immediately. Choose English or 繁體中文 under **Language at next launch**. Save your edits before reopening. To read this guide in Chinese, jump to [繁體中文](guide-zh-TW.md).
 
-### Preview and compare
+## Preview and compare
 
 - **Check a change.** Press and hold the original-view button to see the untouched image. Release to return to your edit. Tap **Compare** and drag the divider across a detail. In **Fix**, use **Hold for before** to compare the repair while keeping your other color and layout choices.
 - **Inspect a detail.** Pinch, double-tap or use the zoom controls to enlarge the preview up to 8×. Drag with one finger to pan, or two while painting. Preview magnification has no effect on export size.
 - **Read the histogram.** The left and right percentages show how many preview pixels reach the dark or bright limit in at least one color channel. If clouds look flat white, lower the highlights and see whether any texture returns. The histogram uses a smaller preview, so the numbers are approximate.
 
-### Color and style
+## Color and style
 
 **Style** offers 14 styles plus **As shot**. Skin undertones mainly affect complexion. Mood styles affect the whole scene. For a portrait, try **Honey** and check whether cheeks or white clothes look too warm. Style is applied before the filter and manual adjustments.
 
@@ -36,9 +36,16 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 | Indoor portrait | Pair a skin undertone with a subtle Portrait Print filter | Cheeks, lips and white clothing |
 | Neon at night | Start with Night Halation and little extra grain | Small lettering around glowing signs |
 
+The same platform at dusk, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
+
+<table>
+<tr><th width="50%">Original</th><th width="50%">Finished</th></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform at dusk after editing, with a darker sky and a pink horizon"></td></tr>
+</table>
+
 These looks approximate camera and film characteristics. Lighting, in-camera noise reduction and sharpening all affect the result.
 
-### Digital zoom repair
+## Digital zoom repair
 
 Open **Fix** and find **Digital zoom repair**. Choose a mode, select **Tap a subject to see it at full size**, then tap the area you want to inspect. Drag the divider across the detail. This close-up isolates the zoom repair. Check color and framing in the main preview.
 
@@ -51,15 +58,22 @@ Open **Fix** and find **Digital zoom repair**. Choose a mode, select **Tap a sub
 
 **Repair scale** describes the scale of blur being treated. For a photo shot at 10× or 25×, start with the scale Luma suggests. For colored speckles in shadows, start with **Color noise**. You can limit AI processing to the subject. **Check names, street numbers and other critical text against the original.** If a stroke has disappeared, the model may guess it incorrectly.
 
-### Water and reflections
+## Water and reflections
 
-Open [Water](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en&retry=1&tab=water) between **Style** and **Fix**. Choose an area, then an effect. A turquoise overlay shows the selection during editing and disappears when you finish.
+Open [Water](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en&tab=water) between **Style** and **Fix**. Choose an area, then an effect. A turquoise overlay shows the selection during editing and disappears when you finish.
 
 - **Shore** works well for a level shoreline. Select an effect, then tap the waterline. The effect applies below it. Paint to add areas or erase to protect a boat or pier. Moving the line keeps your marks.
 - **Local** suits winding rivers and puddles. Trace an area with **Lasso** and release to fill it, or use **Paint** for small details. An empty selection changes no pixels. Use **Undo stroke** for the last mark or **Clear marks** to start over on this layer.
 - **Full** applies the effect across the image. Erase areas you want to protect. A synthetic reflection still appears only below its axis.
 
 **Water** reduces glare while preserving ripples. **Mirror** smooths waves horizontally. **Reflection** creates a synthetic reflection from the scene above the axis. In Local mode the axis starts at the top of the selection. Use **Set axis** to place it yourself. Expand **Feather, glare and waves** to refine the edge, glare, smoothing and waves.
+
+In the photo below, **Reflection** replaced the lower part of the frame with a synthetic reflection. There is no water in the original.
+
+<table>
+<tr><th width="50%">Original</th><th width="50%">With reflection</th></tr>
+<tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="320" alt="Tracks in fog before editing, with a platform railing at the bottom"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="320" alt="Tracks in fog after editing, with a synthetic reflection at the bottom"></td></tr>
+</table>
 
 **Example · Smooth the middle of a lake while keeping a boat sharp**
 
@@ -72,7 +86,7 @@ Each photo supports up to four layers, applied in order. Selecting a layer does 
 
 **Comparisons and resets**　Use **Hold before water edits** to hide all water layers temporarily, keeping color and repairs in view. **Reset layer** clears the selected layer. Resetting repairs leaves water layers in place. Resetting the entire photo in **Export** also clears the water edits.
 
-### Glass and white balance
+## Glass and white balance
 
 For waves or reflections on a lake, use **Water**. For a person or a cabin light reflected in a window, open **Fix**.
 
@@ -82,18 +96,23 @@ For a blue or yellow cast, try automatic white balance or sample a white or gray
 
 **Haze and tone**　Start with automatic repair. Increase dehaze gradually if distant hills look washed out. Lower highlights to protect clouds and lift shadows to open dark areas, then adjust clarity for edges. The before button in **Fix** keeps water effects visible.
 
-### Blur and focus
+## Blur and focus
 
 Open **Blur** and tap the subject you want to keep sharp. The simulated aperture ranges from f/0.95 to f/16. Smaller numbers generally give a softer background. Try f/4 first. If ears, hair or glasses go soft, widen **Sharp range**, then use the brush to restore missed edges. You can also adjust foreground blur and the shape of out-of-focus highlights.
 
-### Frames, text and watermarks
+## Frames, text and watermarks
 
 - **Photo** shows the camera, lens, focal length, aperture, shutter speed, ISO and date when available. If a messaging app removed the metadata, import the original or fill in only the fields you know.
 - **Frame** offers six layouts. Turn it on and choose Blurred backdrop, Info bar, Film, CCD, Instant paper or Simple border. Turn it off to keep the photo borderless.
 - **Text** lets you combine camera settings with your own captions. Info bar, Film and CCD use fixed arrangements. Try Instant paper or Simple border for more control over placement.
 - **Mark** adds text, camera settings or a graphic even without a frame. Check the corners at full size so a mark or date does not cover your subject.
 
-### Recipes and batch editing
+<table>
+<tr><th width="50%">Blurred backdrop</th><th width="50%">CCD</th></tr>
+<tr><td width="50%" align="center"><img src="images/fireworks-after.jpg" width="430" alt="Fireworks in the blurred backdrop frame, with the phone model and exposure below"></td><td width="50%" align="center"><img src="images/night-lights-after.jpg" width="430" alt="A night scene in the CCD frame, with shooting mode, battery, exposure and date in the corners"></td></tr>
+</table>
+
+## Recipes and batch editing
 
 Tap the bookmark, give your recipe a name and save it. You can keep up to 24 recipes on this device. Tap a recipe name to apply it to another photo. Recipes include the filter, adjustments and style. They leave photos, text and masks out.
 
@@ -101,7 +120,7 @@ Add up to 30 photos and tap thumbnails to switch between them. Each keeps its ed
 
 Tap ↺ beside a changed control to restore just that setting. A section reset applies to that group. The bottom of **Export** lets you reset the entire photo. Where an **Undo** message appears, tap it promptly to reverse the action.
 
-### Full resolution export
+## Full resolution export
 
 Use **Export** to set the file options, then tap **Export photo** or **Export all** at the top. Each new session starts at full size. Luma renders from the original file, keeping the small preview separate.
 
@@ -119,15 +138,15 @@ After selecting a smaller size, tap **Restore full size and quality** to return 
 
 On iPhone, tap **Save to Photos** and choose **Save Image**. For multiple results use **Save all**. If file sharing is unavailable, use **Download** or **Download all**. **Check that the files are in Photos or Files before closing the page.**
 
-### Offline use and updates
+## Offline use and updates
 
-**Android app**　Use Android 10 or later with an updated Android System WebView. Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Luma. Models are bundled with the app. The network setup below applies to the web edition.
+**Android app**　This project page does not offer a download at the moment. These notes are for people who already have the app. Use Android 10 or later with an updated Android System WebView. Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Luma. Models are bundled with the app. The network setup below applies to the web edition.
 
 **Web edition**　Open Luma while connected and look in Studio settings for **Essential tools are available offline**. If you launch from the Home Screen, check there too. Save Depth, Reflection and Inpainting individually or choose **Save models offline** for all three, about 65 MB in total. Wait until each row says **Saved**.
 
 AI zoom, depth and glass models need WebGL 2. The browser can clear cached files when space is low. Removing models leaves photos and recipes alone. To pick up an update, save your work, open Luma online, close all Luma tabs and Home Screen windows, then reopen it.
 
-### Troubleshooting
+## Troubleshooting
 
 - **Water still under Fix?** Save your work, then reopen Luma online. Swipe the bottom toolbar to find Water beside Style. Check for version 1.2.0 or later at the bottom of Studio settings.
 
@@ -137,13 +156,13 @@ AI zoom, depth and glass models need WebGL 2. The browser can clear cached files
 - **Import or AI unavailable?** Image support depends on browser decoding. Try JPG or PNG. Download models while online, or use Faithful or Text for zoom repair without AI.
 - **Missing recipes?** Recipes stay in the browser or app where you saved them. They do not sync across devices, browsers or earlier products.
 
-### Privacy and credits
+## Privacy and credits
 
 The editor processes photos on your device. Loading the site, fonts and models makes ordinary network requests. The browser can retain preferences, recipes, logos and watermarks. It does not automatically save an editable project with your photos and brush strokes. Clearing site data removes local settings.
 
 Before posting, review **Write location** in **Export** and look for visible place names or dates. Hiding frame text does not strip location metadata.
 
-EN906 maintains Luma Studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation and LaMa for local fills. Components, models and fonts keep their respective licenses.
+EN906 maintains Luma Studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation, LaMa for local fills and reflection-removal (includes DINOv3) for glass. Components, models and fonts keep their respective licenses.
 
 [Privacy](https://luma-en906.idealhymn4096.chatgpt.site/privacy.html#english) · [Components and licenses](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html) · [Report an issue](https://github.com/EN906/luma-studio/issues)
 
