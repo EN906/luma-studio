@@ -17,15 +17,21 @@ Originals on the left, finished in Luma on the right. Tap a photo to see it larg
 
 <table>
 <tr><th width="50%">原圖 · Original</th><th width="50%">成品 · Finished</th></tr>
-<tr><td width="50%" align="center"><img src="images/fireworks-before.jpg" width="430" alt="煙火原圖 · Fireworks before editing"></td><td width="50%" align="center"><img src="images/fireworks-after.jpg" width="430" alt="煙火成品 · Fireworks after editing"></td></tr>
+<tr><td width="50%" align="center"><img src="images/fireworks-before.jpg" width="400" alt="煙火原圖 · Fireworks before editing"></td><td width="50%" align="center"><img src="images/fireworks-after.jpg" width="400" alt="煙火成品 · Fireworks after editing"></td></tr>
 <tr><td colspan="2"><b>煙火</b>　夜空壓得更暗，金色更濃。配模糊背景相框。<br><b>Fireworks.</b> A darker sky and richer gold, in the blurred backdrop frame.</td></tr>
-<tr><td width="50%" align="center"><img src="images/night-lights-before.jpg" width="430" alt="夜間燈光原圖 · Night lights before editing"></td><td width="50%" align="center"><img src="images/night-lights-after.jpg" width="430" alt="夜間燈光成品 · Night lights after editing"></td></tr>
+<tr><td width="50%" align="center"><img src="images/night-market-before.jpg" width="400" alt="夜市原圖 · Night market before editing"></td><td width="50%" align="center"><img src="images/night-market-after.jpg" width="400" alt="夜市成品 · Night market after editing"></td></tr>
+<tr><td colspan="2"><b>夜市</b>　燈光和帳篷更暖，夜空壓暗。配 CCD 相框和對焦框。<br><b>Night market.</b> Warmer lights and tents under a darker sky, in the CCD frame with a focus box.</td></tr>
+<tr><td width="50%" align="center"><img src="images/night-lights-before.jpg" width="400" alt="夜間燈光原圖 · Night lights before editing"></td><td width="50%" align="center"><img src="images/night-lights-after.jpg" width="400" alt="夜間燈光成品 · Night lights after editing"></td></tr>
 <tr><td colspan="2"><b>夜間燈光</b>　最亮的幾處加上星芒。配 CCD 相框。<br><b>Night lights.</b> Starbursts on the brightest lights, in the CCD frame.</td></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="傍晚月台原圖 · Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="傍晚月台成品 · Platform at dusk after editing"></td></tr>
+<tr><td width="50%" align="center"><img src="images/train-before.jpg" width="400" alt="高鐵列車原圖 · High speed train before editing"></td><td width="50%" align="center"><img src="images/train-after.jpg" width="400" alt="高鐵列車成品 · High speed train after editing"></td></tr>
+<tr><td colspan="2"><b>高鐵列車</b>　灰白的天空壓暗一點，帶出淡淡的粉色。<br><b>High speed train.</b> The pale sky is slightly darker, with a hint of pink.</td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="傍晚月台原圖 · Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="傍晚月台成品 · Platform at dusk after editing"></td></tr>
 <tr><td colspan="2"><b>傍晚月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform at dusk.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
-<tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="320" alt="霧中軌道原圖 · Tracks in fog before editing"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="320" alt="霧中軌道成品 · Tracks in fog after editing"></td></tr>
+<tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="300" alt="霧中軌道原圖 · Tracks in fog before editing"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="300" alt="霧中軌道成品 · Tracks in fog after editing"></td></tr>
 <tr><td colspan="2"><b>霧中軌道</b>　偏藍的天空調回灰白。下方是在「水面」加上的合成倒影。<br><b>Tracks in fog.</b> The blue cast is gone. The reflection is synthetic, added in Water.</td></tr>
-<tr><td width="50%" align="center"><img src="images/christmas-tree-before.jpg" width="320" alt="聖誕樹原圖 · Christmas tree before editing"></td><td width="50%" align="center"><img src="images/christmas-tree-after.jpg" width="320" alt="聖誕樹成品 · Christmas tree after editing"></td></tr>
+<tr><td width="50%" align="center"><img src="images/taipei-101-before.jpg" width="300" alt="台北 101原圖 · Taipei 101 before editing"></td><td width="50%" align="center"><img src="images/taipei-101-after.jpg" width="300" alt="台北 101成品 · Taipei 101 after editing"></td></tr>
+<tr><td colspan="2"><b>台北 101</b>　在「水面」替城市加上合成倒影，大樓的玻璃顏色更深。<br><b>Taipei 101.</b> A synthetic reflection added in Water, with deeper color in the glass.</td></tr>
+<tr><td width="50%" align="center"><img src="images/christmas-tree-before.jpg" width="300" alt="聖誕樹原圖 · Christmas tree before editing"></td><td width="50%" align="center"><img src="images/christmas-tree-after.jpg" width="300" alt="聖誕樹成品 · Christmas tree after editing"></td></tr>
 <tr><td colspan="2"><b>聖誕樹</b>　只看調色的差別。暗部提亮一點，燈串更金黃。<br><b>Christmas tree.</b> Color only. Slightly lifted shadows and warmer lights.</td></tr>
 </table>
 
