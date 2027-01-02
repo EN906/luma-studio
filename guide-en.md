@@ -1,6 +1,6 @@
-# Luma Studio user guide
+# Frame 930: Photo studio user guide
 
-[Open Luma](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) · [Project home](README.md) · [繁體中文](guide-zh-TW.md)
+[Open Frame 930](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) · [Project home](README.md) · [繁體中文](guide-zh-TW.md)
 
 Start with a single photo or jump straight to a tool. On a narrow screen, swipe the bottom toolbar sideways to reach all 12 tabs.
 
@@ -8,7 +8,7 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 
 ## Quick start
 
-1. Open [Luma Studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
+1. Open [Frame 930: Photo studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
 2. Try a look on the sample coastal train. The image is generated and the camera settings are examples. Tap **Import photos** to edit and save your own pictures. Start with originals from your photo library when possible.
 3. Use **Fix** for color casts or soft details. Choose a base in **Style**, try a look in **Filters**, then fine-tune the light in **Adjust**. Skip any step you don’t need. New photos start without a frame.
 4. Check the pixel dimensions and format in **Export**. Tap **Export photo**, then **Save to Photos** and **Save Image** in the share sheet.
@@ -36,11 +36,11 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 | Indoor portrait | Pair a skin undertone with a subtle Portrait Print filter | Cheeks, lips and white clothing |
 | Neon at night | Start with Night Halation and little extra grain | Small lettering around glowing signs |
 
-The same platform in the afternoon, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
+The same platform at dusk, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
 
 <table>
 <tr><th width="50%">Original</th><th width="50%">Finished</th></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform in the afternoon after editing, with a darker sky and a pink horizon"></td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform at dusk after editing, with a darker sky and a pink horizon"></td></tr>
 </table>
 
 These looks approximate camera and film characteristics. Lighting, in-camera noise reduction and sharpening all affect the result.
@@ -56,11 +56,11 @@ Open **Fix** and find **Digital zoom repair**. Choose a mode, select **Tap a sub
 | Natural | Travel photos and handheld distant subjects | Varies the amount of AI processing according to lens information and blur |
 | Extreme zoom | Distant scenes with very soft detail | Check railings, leaves and tiles for repeated patterns. Switch back to Natural if texture looks artificial |
 
-**Repair scale** describes the scale of blur being treated. For a photo shot at 10× or 25×, start with the scale Luma suggests. For colored speckles in shadows, start with **Color noise**. You can limit AI processing to the subject. **Check names, street numbers and other critical text against the original.** If a stroke has disappeared, the model may guess it incorrectly.
+**Repair scale** describes the scale of blur being treated. For a photo shot at 10× or 25×, start with the scale Frame 930 suggests. For colored speckles in shadows, start with **Color noise**. You can limit AI processing to the subject. **Check names, street numbers and other critical text against the original.** If a stroke has disappeared, the model may guess it incorrectly.
 
 ## Starburst
 
-**Starburst** sits between **Style** and **Water**. It adds rays to streetlights, headlights and other bright points. Choose a ray count to turn it on, and Luma looks for lights automatically.
+**Starburst** sits between **Style** and **Water**. It adds rays to streetlights, headlights and other bright points. Choose a ray count to turn it on, and Frame 930 looks for lights automatically.
 
 | Option | What it does | Default |
 | --- | --- | --- |
@@ -116,6 +116,8 @@ For a blue or yellow cast, try automatic white balance or sample a white or gray
 
 ## Blur and focus
 
+In 1.4.2, the editor protects shadows after applying repairs and blur. Check fine hair and dark clothing at high magnification. If you see sharp black fragments in the background, check your version in Studio settings and follow [the update steps](#offline-use-and-updates).
+
 Open **Blur** and tap the subject you want to keep sharp. The simulated aperture ranges from f/0.95 to f/16. Smaller numbers generally give a softer background. Try f/4 first. If ears, hair or glasses go soft, widen **Sharp range**, then use the brush to restore missed edges. You can also adjust foreground blur and the shape of out-of-focus highlights.
 
 ## Frames, text and watermarks
@@ -134,7 +136,7 @@ Open **Blur** and tap the subject you want to keep sharp. The simulated aperture
 
 Tap the bookmark, give your recipe a name and save it. You can keep up to 24 recipes on this device. Tap a recipe name to apply it to another photo. Recipes include the filter, adjustments, style and starburst settings. They leave out photos, text, masks, hand-picked lights and individual light colors.
 
-**Move recipes to another device or address.** In **My recipes**, tap **Export all** and keep the JSON file. In the new place, open **My recipes**, tap **Import recipes** and choose the file. Duplicates are skipped. The web edition and the Android app use the same format. Android saves the file in Download/Luma.
+**Move recipes to another device or address.** In **My recipes**, tap **Export all** and keep the JSON file. In the new place, open **My recipes**, tap **Import recipes** and choose the file. Duplicates are skipped. The web edition and the Android app use the same format. Android saves the file in Download/Frame 930.
 
 Add up to 30 photos and tap thumbnails to switch between them. Each keeps its edits during the session. In **Photo**, use the multi-photo option to copy the current adjustments to the other images. Water selections and glass fills stay with their own photos. Review each image after copying. For color alone, use a recipe.
 
@@ -142,7 +144,7 @@ Tap ↺ beside a changed control to restore just that setting. A section reset a
 
 ## Full resolution export
 
-Use **Export** to set the file options, then tap **Export photo** or **Export all** at the top. Each new session starts at full size. Luma renders from the original file, keeping the small preview separate.
+Use **Export** to set the file options, then tap **Export photo** or **Export all** at the top. Each new session starts at full size. Frame 930 renders from the original file, keeping the small preview separate.
 
 | Option | Result |
 | --- | --- |
@@ -152,25 +154,25 @@ Use **Export** to set the file options, then tap **Export photo** or **Export al
 | PNG | Stores the edited pixels losslessly. Typically larger, useful if you plan to edit again |
 | Color and metadata | Choose Auto, Display P3 or sRGB on supported devices. Review shooting details and location separately |
 
-After selecting a smaller size, tap **Restore full size and quality** to return to the original dimensions. Check the dimensions before export, then verify the actual size, format and file size below the result. If a device cannot handle the requested size, remove the frame, process one photo at a time or choose a shorter long edge. Luma does not silently reduce resolution to finish the export.
+After selecting a smaller size, tap **Restore full size and quality** to return to the original dimensions. Check the dimensions before export, then verify the actual size, format and file size below the result. If a device cannot handle the requested size, remove the frame, process one photo at a time or choose a shorter long edge. Frame 930 does not silently reduce resolution to finish the export.
 
-**HDR and pixel dimensions are separate.** After color edits, repairs, a watermark or a CCD frame, Luma skips the original JPG HDR gain map by default. Forcing it back on can give unexpected brightness. Keeping the pixel dimensions does not guarantee the original bit depth, HDR or every metadata field.
+**HDR and pixel dimensions are separate.** After color edits, repairs, a watermark or a CCD frame, Frame 930 skips the original JPG HDR gain map by default. Forcing it back on can give unexpected brightness. Keeping the pixel dimensions does not guarantee the original bit depth, HDR or every metadata field.
 
 On iPhone, tap **Save to Photos** and choose **Save Image**. For multiple results use **Save all**. If file sharing is unavailable, use **Download** or **Download all**. **Check that the files are in Photos or Files before closing the page.**
 
 ## Offline use and updates
 
-**Android app**　Needs Android 10 or later. Builds are posted in [Releases](https://github.com/EN906/luma-studio/releases). Download the APK, open it and follow the prompts to allow the install. Installing over an older version keeps your recipes and settings. Keep Android System WebView updated.
+**Android app**　Requires Android 10 or later. To keep your settings and recipes, install the update over Luma Studio 1.4.1. Previous exports stay in the Luma folder. Builds are posted in [Releases](https://github.com/EN906/frame-930-photo-studio/releases). Download the APK, open it and follow the prompts to allow the install. Keep Android System WebView updated.
 
-Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Luma. Models are bundled and the app asks for no network permission. The network setup below applies to the web edition.
+Import photos with the system picker. Choose a format and export one photo or the batch. Tap **Save to gallery** or **Save all**, wait for confirmation and look in Pictures/Frame 930. Models are bundled and the app asks for no network permission. The network setup below applies to the web edition.
 
-**Web edition**　Open Luma while connected and look in Studio settings for **Essential tools are available offline**. If you launch from the Home Screen, check there too. Save Depth, Reflection and Inpainting individually or choose **Save models offline** for all three, about 65 MB in total. Wait until each row says **Saved**.
+**Web edition**　Open Frame 930 while connected and look in Studio settings for **Essential tools are available offline**. If you launch from the Home Screen, check there too. Save Depth, Reflection and Inpainting individually or choose **Save models offline** for all three, about 65 MB in total. Wait until each row says **Saved**.
 
-AI zoom, depth and glass models need WebGL 2. The browser can clear cached files when space is low. Removing models leaves photos and recipes alone. To pick up an update, save your work, open Luma online, close all Luma tabs and Home Screen windows, then reopen it.
+AI zoom, depth and glass models need WebGL 2. The browser can clear cached files when space is low. Removing models leaves photos and recipes alone. To pick up an update, save your work, open Frame 930 online, close all Frame 930 tabs and Home Screen windows, then reopen it.
 
 ## Troubleshooting
 
-- **Water still under Fix?** Save your work, then reopen Luma online. Swipe the bottom toolbar to find Water beside Starburst. Check for version 1.2.0 or later at the bottom of Studio settings.
+- **Water still under Fix?** Save your work, then reopen Frame 930 online. Swipe the bottom toolbar to find Water beside Starburst. Check for version 1.2.0 or later at the bottom of Studio settings.
 
 - **No export button?** The sample is for trying effects. Import your own picture to see **Export photo**.
 - **A result looks soft?** Compare the saved dimensions with the export settings. If they match, turn off smoothing, glow, blur and noise reduction one at a time. If only a shared copy looks soft, check the file from before it was sent.
@@ -184,8 +186,8 @@ The editor processes photos on your device. Loading the site, fonts and models m
 
 Before posting, review **Write location** in **Export** and look for visible place names or dates. Hiding frame text does not strip location metadata.
 
-EN906 maintains Luma Studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation, LaMa for local fills and reflection-removal (includes DINOv3) for glass. Components, models and fonts keep their respective licenses.
+EN906 maintains Frame 930: Photo studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation, LaMa for local fills and reflection-removal (includes DINOv3) for glass. Components, models and fonts keep their respective licenses.
 
-[Privacy](https://luma-en906.idealhymn4096.chatgpt.site/privacy.html#english) · [Components and licenses](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html) · [Report an issue](https://github.com/EN906/luma-studio/issues)
+[Privacy](https://luma-en906.idealhymn4096.chatgpt.site/privacy.html#english) · [Components and licenses](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html) · [Report an issue](https://github.com/EN906/frame-930-photo-studio/issues)
 
 When reporting a problem, include your device, system version, original dimensions, steps and export settings. Keep personal information, addresses and location metadata out of public reports.

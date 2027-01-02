@@ -1,19 +1,23 @@
-# Luma 映室 · Luma Studio
+# Frame 930: Photo Studio
 
-Luma 映室是為手機攝影所開發的相片編輯器。調色、修復、加框到原尺寸輸出，都在你的裝置上完成。
+Frame 930: 映室是為手機攝影所開發的相片編輯器。調色、修復、加框到原尺寸輸出，都在你的裝置上完成。
 
-Luma Studio is a photo editor developed for phone photography. Color, repair, frame and export at full size, all on your own device.
+Frame 930: Photo studio is a photo editor developed for phone photography. Color, repair, frame and export at full size, all on your own device.
 
 **[開啟中文版](https://luma-en906.idealhymn4096.chatgpt.site/?lang=zh)　·　[Open in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en)**
 
-[中文使用手冊](guide-zh-TW.md)　|　[English user guide](guide-en.md)　|　[回報問題 · Issues](https://github.com/EN906/luma-studio/issues)
+[中文使用手冊](guide-zh-TW.md)　|　[English user guide](guide-en.md)　|　[回報問題 · Issues](https://github.com/EN906/frame-930-photo-studio/issues)
 
 [繁體中文介紹](#繁體中文)　·　[English overview](#english)
 
+**1.4.2**　Luma 映室更名為 **Frame 930: 映室**。網頁版沿用原網址，會持續修正問題。接下來的開發重心是 iOS App，目前仍在準備上架。
+
+**1.4.2**　Luma Studio is now **Frame 930: Photo studio**. The web editor keeps its address and will continue to receive bug fixes. Development is focused on the upcoming iOS app.
+
 ## 作品範例 · Sample edits
 
-左邊是原圖，右邊是用 Luma 完成的作品。點圖片可以看大圖。<br>
-Originals on the left, finished in Luma on the right. Tap a photo to see it larger.
+左邊是原圖，右邊是用 Frame 930 完成的作品。點圖片可以看大圖。<br>
+Originals on the left, finished in Frame 930 on the right. Tap a photo to see it larger.
 
 <table>
 <tr><th width="50%">原圖 · Original</th><th width="50%">成品 · Finished</th></tr>
@@ -25,8 +29,8 @@ Originals on the left, finished in Luma on the right. Tap a photo to see it larg
 <tr><td colspan="2"><b>夜間燈光</b>　最亮的幾處加上星芒。配 CCD 相框。<br><b>Night lights.</b> Starbursts on the brightest lights, in the CCD frame.</td></tr>
 <tr><td width="50%" align="center"><img src="images/train-before.jpg" width="400" alt="高鐵列車原圖 · High speed train before editing"></td><td width="50%" align="center"><img src="images/train-after.jpg" width="400" alt="高鐵列車成品 · High speed train after editing"></td></tr>
 <tr><td colspan="2"><b>高鐵列車</b>　灰白的天空壓暗一點，帶出淡淡的粉色。<br><b>High speed train.</b> The pale sky is slightly darker, with a hint of pink.</td></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="午後月台原圖 · Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="午後月台成品 · Platform in the afternoon after editing"></td></tr>
-<tr><td colspan="2"><b>午後月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform in the afternoon.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="傍晚月台原圖 · Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="傍晚月台成品 · Platform at dusk after editing"></td></tr>
+<tr><td colspan="2"><b>傍晚月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform at dusk.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
 <tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="300" alt="霧中軌道原圖 · Tracks in fog before editing"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="300" alt="霧中軌道成品 · Tracks in fog after editing"></td></tr>
 <tr><td colspan="2"><b>霧中軌道</b>　偏藍的天空調回灰白。下方是在「水面」加上的合成倒影。<br><b>Tracks in fog.</b> The blue cast is gone. The reflection is synthetic, added in Water.</td></tr>
 <tr><td width="50%" align="center"><img src="images/taipei-101-before.jpg" width="300" alt="台北 101原圖 · Taipei 101 before editing"></td><td width="50%" align="center"><img src="images/taipei-101-after.jpg" width="300" alt="台北 101成品 · Taipei 101 after editing"></td></tr>
@@ -41,7 +45,7 @@ Originals on the left, finished in Luma on the right. Tap a photo to see it larg
 
 ### 這是什麼
 
-Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀況：傍晚街景的顏色太平、數位放大後招牌糊掉、湖面一片雜亂，或是隔著車窗拍到自己的倒影。
+Frame 930 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀況：傍晚街景的顏色太平、數位放大後招牌糊掉、湖面一片雜亂，或是隔著車窗拍到自己的倒影。
 
 你可以只修一個地方，也可以從修復、調色一路做到加相框。新照片預設不加框，輸出時保留原圖的像素尺寸。
 
@@ -73,19 +77,19 @@ Luma 用瀏覽器打開就能使用。它處理的是手機拍照常遇到的狀
 
 ### 開始使用
 
-1. 用 iPhone 的 Safari 開啟 [Luma 映室](https://luma-en906.idealhymn4096.chatgpt.site/?lang=zh)。想從主畫面打開，點「分享」，再選「加入主畫面」。
+1. 用 iPhone 的 Safari 開啟 [Frame 930: 映室](https://luma-en906.idealhymn4096.chatgpt.site/?lang=zh)。想從主畫面打開，點「分享」，再選「加入主畫面」。
 2. 首頁是示範圖。點「匯入照片」，從相簿選自己的照片。
 3. 在底部工具列左右滑動，選要用的分頁。每一步都可以跳過。
 4. 到「輸出」點「輸出這張」，再點「存到相簿」，從分享選單選「儲存影像」。
 
-Android 安裝檔會放在 [Releases](https://github.com/EN906/luma-studio/releases)，步驟見[使用手冊](guide-zh-TW.md#離線使用與更新)。
+Android 安裝檔會放在 [Releases](https://github.com/EN906/frame-930-photo-studio/releases)，步驟見[使用手冊](guide-zh-TW.md#離線使用與更新)。
 
 ### 裝置與需求
 
 | 項目 | 說明 |
 | --- | --- |
 | iPhone | 用 Safari 開啟，可以加入主畫面 |
-| Android | 安裝版適用 Android 10 以上，檔案會放在 [Releases](https://github.com/EN906/luma-studio/releases)。模型已內建，不申請網路權限 |
+| Android | 安裝版適用 Android 10 以上，檔案會放在 [Releases](https://github.com/EN906/frame-930-photo-studio/releases)。模型已內建，不申請網路權限 |
 | AI 功能 | 需要支援 WebGL 2。不支援時，望遠修復仍可用「保真」和「文字保真」 |
 | 離線 | 網頁版先連網開過一次。要離線使用景深、玻璃反光和局部填補，先在設定下載模型，共約 65 MB |
 
@@ -107,22 +111,23 @@ Android 安裝檔會放在 [Releases](https://github.com/EN906/luma-studio/relea
 
 ### 版本紀錄
 
-- **1.4.1**　2027-01-01　自動星芒會找到更多路燈和燈泡，仍會略過長方形窗戶。
+- **1.4.2**　2027-01-03　修正散景使深色頭髮和衣服出現黑色碎邊的問題。預覽與原尺寸輸出都會在修復和散景完成後，再取樣保護暗部。
+- **1.4.1**　2027-01-01　放寬自動星芒的光點大小、形狀與周圍亮度限制，保留長方形窗戶排除規則。
 - **1.4.0**　2027-01-01　配方可以匯出和匯入。極暗的夜空套用濾鏡後不再偏綠。自動星芒會略過長方形窗戶。
 - **1.2.0**　2026-12-29　「水面」從「修復」移出，成為獨立分頁。還原修復時會保留水面圖層。
 - **1.1**　2026-12-28　以 Luma 映室的名稱公開，附中英文使用說明。
 
 ### 關於這個專案
 
-Luma 映室由 EN906 開發和維護，前身是「照片調校」。這裡放使用手冊和問題回報，程式原始碼不公開。
+Frame 930: 映室由 EN906 開發和維護，前身是「照片調校」。這裡放使用手冊和問題回報，程式原始碼不公開。
 
-© EN906，保留所有權利。想引用或轉載這裡的文字、照片或設計，請先開 [Issue](https://github.com/EN906/luma-studio/issues) 詢問，完整說明見 [LICENSE](LICENSE)。你用 Luma 完成的照片屬於你自己。
+© EN906，保留所有權利。想引用或轉載這裡的文字、照片或設計，請先開 [Issue](https://github.com/EN906/frame-930-photo-studio/issues) 詢問，完整說明見 [LICENSE](LICENSE)。你用 Frame 930 完成的照片屬於你自己。
 
 使用的開源元件包括 exifr（讀取拍攝資料）、Real-ESRGAN（望遠細節）、Depth Anything V2 Small（估算景深）、LaMa（局部填補）和 reflection-removal（玻璃反光，內含 DINOv3）。各元件依各自的授權使用，全文見[開源授權](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html)。
 
 ### 回報問題
 
-請開 [Issue](https://github.com/EN906/luma-studio/issues)，附上裝置、系統版本、照片的原始尺寸、操作步驟和輸出設定。Issue 是公開的，請不要上傳看得出個人資料、地址或定位的照片。
+請開 [Issue](https://github.com/EN906/frame-930-photo-studio/issues)，附上裝置、系統版本、照片的原始尺寸、操作步驟和輸出設定。Issue 是公開的，請不要上傳看得出個人資料、地址或定位的照片。
 
 ---
 
@@ -130,7 +135,7 @@ Luma 映室由 EN906 開發和維護，前身是「照片調校」。這裡放�
 
 ### What it is
 
-Luma opens in your browser. It deals with the things that often go wrong in phone photos: flat color in an evening street, a sign that turned to mush under digital zoom, a messy lake surface, or your own reflection in a train window.
+Frame 930 opens in your browser. It deals with the things that often go wrong in phone photos: flat color in an evening street, a sign that turned to mush under digital zoom, a messy lake surface, or your own reflection in a train window.
 
 Fix one thing and stop there, or go from repair to color to a finished frame. New photos start without a frame, and exports keep the original pixel dimensions.
 
@@ -162,19 +167,19 @@ The [user guide](guide-en.md) covers every tool, including a [full water example
 
 ### Getting started
 
-1. Open [Luma Studio](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To keep it on your Home Screen, tap Share, then Add to Home Screen.
+1. Open [Frame 930: Photo studio](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To keep it on your Home Screen, tap Share, then Add to Home Screen.
 2. The first picture is a sample. Tap Import photos to choose your own.
 3. Swipe the bottom toolbar to find a tool. Skip any step you don’t need.
 4. In Export, tap Export photo, then Save to Photos, and choose Save Image in the share sheet.
 
-Android builds are posted in [Releases](https://github.com/EN906/luma-studio/releases). See the [user guide](guide-en.md#offline-use-and-updates) for the steps.
+Android builds are posted in [Releases](https://github.com/EN906/frame-930-photo-studio/releases). See the [user guide](guide-en.md#offline-use-and-updates) for the steps.
 
 ### Devices and requirements
 
 | Item | Details |
 | --- | --- |
 | iPhone | Opens in Safari and can be added to the Home Screen |
-| Android | The app needs Android 10 or later and is posted in [Releases](https://github.com/EN906/luma-studio/releases). Models are included and it asks for no network permission |
+| Android | The app needs Android 10 or later and is posted in [Releases](https://github.com/EN906/frame-930-photo-studio/releases). Models are included and it asks for no network permission |
 | AI tools | Need WebGL 2. Without it, Faithful and Text still work for zoom repair |
 | Offline | Open the web edition online once. To use depth, glass and fill tools offline, download the models in settings, about 65 MB in total |
 
@@ -196,19 +201,20 @@ Android builds are posted in [Releases](https://github.com/EN906/luma-studio/rel
 
 ### Version history
 
-- **1.4.1**, January 1, 2027. Automatic starbursts find more street lights and bulbs, and still skip rectangular windows.
+- **1.4.2**, January 3, 2027. Fixed sharp black outlines around dark hair and clothing in blurred backgrounds. Both previews and full-size exports now sample shadows after repairs and blur, before color grading.
+- **1.4.1**, January 1, 2027. Automatic starbursts accept a wider range of light sizes, shapes and surroundings while still filtering out rectangular windows.
 - **1.4.0**, January 1, 2027. Recipes can be exported and imported. Very dark skies no longer turn green under a filter. Automatic starbursts skip rectangular windows.
 - **1.2.0**, December 29, 2026. Water moved out of Fix and became its own tab. Resetting repairs leaves the water layers in place.
 - **1.1**, December 28, 2026. First release under the Luma Studio name, with guides in Chinese and English.
 
 ### About this project
 
-EN906 develops and maintains Luma Studio, which grew out of Photo Retune. This repository holds the user guides and issue reports. The source code is not public.
+EN906 develops and maintains Frame 930: Photo studio, which grew out of Photo Retune. This repository holds the user guides and issue reports. The source code is not public.
 
-© EN906. All rights reserved. To quote or reuse the text, photos or design, please [open an issue](https://github.com/EN906/luma-studio/issues) first. The full terms are in [LICENSE](LICENSE). Photos you finish in Luma are yours.
+© EN906. All rights reserved. To quote or reuse the text, photos or design, please [open an issue](https://github.com/EN906/frame-930-photo-studio/issues) first. The full terms are in [LICENSE](LICENSE). Photos you finish in Frame 930 are yours.
 
 Open-source components include exifr (camera metadata), Real-ESRGAN (zoom detail), Depth Anything V2 Small (depth), LaMa (local fills) and reflection-removal (glass, includes DINOv3). Each component keeps its own license. See [open-source licenses](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html).
 
 ### Reporting a problem
 
-[Open an issue](https://github.com/EN906/luma-studio/issues) with your device, system version, the photo’s original dimensions, the steps and your export settings. Issues are public, so please leave out photos that show personal details, addresses or location data.
+[Open an issue](https://github.com/EN906/frame-930-photo-studio/issues) with your device, system version, the photo’s original dimensions, the steps and your export settings. Issues are public, so please leave out photos that show personal details, addresses or location data.
