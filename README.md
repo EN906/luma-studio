@@ -2,7 +2,7 @@
 
 Frame 930: 映室是為手機攝影所開發的相片編輯器。調色、修復、加框到原尺寸輸出，都在你的裝置上完成。
 
-Frame 930: Photo studio is a photo editor developed for phone photography. Color, repair, frame and export at full size, all on your own device.
+Frame 930: Photo Studio is a photo editor developed for phone photography. Color, repair, frame and export at full size, all on your own device.
 
 **[開啟中文版](https://luma-en906.idealhymn4096.chatgpt.site/?lang=zh)　·　[Open in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en)**
 
@@ -12,7 +12,7 @@ Frame 930: Photo studio is a photo editor developed for phone photography. Color
 
 **1.4.2**　Luma 映室更名為 **Frame 930: 映室**。網頁版沿用原網址，會持續修正問題。接下來的開發重心是 iOS App，目前仍在準備上架。
 
-**1.4.2**　Luma Studio is now **Frame 930: Photo studio**. The web editor keeps its address and will continue to receive bug fixes. Development is focused on the upcoming iOS app.
+**1.4.2**　Luma Studio is now **Frame 930: Photo Studio**. The web editor keeps its address and will continue to receive bug fixes. Development is focused on the upcoming iOS app.
 
 ## 作品範例 · Sample edits
 
@@ -29,8 +29,8 @@ Originals on the left, finished in Frame 930 on the right. Tap a photo to see it
 <tr><td colspan="2"><b>夜間燈光</b>　最亮的幾處加上星芒。配 CCD 相框。<br><b>Night lights.</b> Starbursts on the brightest lights, in the CCD frame.</td></tr>
 <tr><td width="50%" align="center"><img src="images/train-before.jpg" width="400" alt="高鐵列車原圖 · High speed train before editing"></td><td width="50%" align="center"><img src="images/train-after.jpg" width="400" alt="高鐵列車成品 · High speed train after editing"></td></tr>
 <tr><td colspan="2"><b>高鐵列車</b>　灰白的天空壓暗一點，帶出淡淡的粉色。<br><b>High speed train.</b> The pale sky is slightly darker, with a hint of pink.</td></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="傍晚月台原圖 · Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="傍晚月台成品 · Platform at dusk after editing"></td></tr>
-<tr><td colspan="2"><b>傍晚月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform at dusk.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="午後月台原圖 · Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="午後月台成品 · Platform in the afternoon after editing"></td></tr>
+<tr><td colspan="2"><b>午後月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform in the afternoon.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
 <tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="300" alt="霧中軌道原圖 · Tracks in fog before editing"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="300" alt="霧中軌道成品 · Tracks in fog after editing"></td></tr>
 <tr><td colspan="2"><b>霧中軌道</b>　偏藍的天空調回灰白。下方是在「水面」加上的合成倒影。<br><b>Tracks in fog.</b> The blue cast is gone. The reflection is synthetic, added in Water.</td></tr>
 <tr><td width="50%" align="center"><img src="images/taipei-101-before.jpg" width="300" alt="台北 101原圖 · Taipei 101 before editing"></td><td width="50%" align="center"><img src="images/taipei-101-after.jpg" width="300" alt="台北 101成品 · Taipei 101 after editing"></td></tr>
@@ -167,7 +167,7 @@ The [user guide](guide-en.md) covers every tool, including a [full water example
 
 ### Getting started
 
-1. Open [Frame 930: Photo studio](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To keep it on your Home Screen, tap Share, then Add to Home Screen.
+1. Open [Frame 930: Photo Studio](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To keep it on your Home Screen, tap Share, then Add to Home Screen.
 2. The first picture is a sample. Tap Import photos to choose your own.
 3. Swipe the bottom toolbar to find a tool. Skip any step you don’t need.
 4. In Export, tap Export photo, then Save to Photos, and choose Save Image in the share sheet.
@@ -209,7 +209,7 @@ Android builds are posted in [Releases](https://github.com/EN906/frame-930-photo
 
 ### About this project
 
-EN906 develops and maintains Frame 930: Photo studio, which grew out of Photo Retune. This repository holds the user guides and issue reports. The source code is not public.
+EN906 develops and maintains Frame 930: Photo Studio, which grew out of Photo Retune. This repository holds the user guides and issue reports. The source code is not public.
 
 © EN906. All rights reserved. To quote or reuse the text, photos or design, please [open an issue](https://github.com/EN906/frame-930-photo-studio/issues) first. The full terms are in [LICENSE](LICENSE). Photos you finish in Frame 930 are yours.
 

@@ -1,4 +1,4 @@
-# Frame 930: Photo studio user guide
+# Frame 930: Photo Studio user guide
 
 [Open Frame 930](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) · [Project home](README.md) · [繁體中文](guide-zh-TW.md)
 
@@ -8,7 +8,7 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 
 ## Quick start
 
-1. Open [Frame 930: Photo studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
+1. Open [Frame 930: Photo Studio in English](https://luma-en906.idealhymn4096.chatgpt.site/?lang=en) in Safari on your iPhone. To launch it from your Home Screen, tap **Share**, choose **Add to Home Screen**, then tap **Add**. If Safari offers **Open as Web App**, leave it on.
 2. Try a look on the sample coastal train. The image is generated and the camera settings are examples. Tap **Import photos** to edit and save your own pictures. Start with originals from your photo library when possible.
 3. Use **Fix** for color casts or soft details. Choose a base in **Style**, try a look in **Filters**, then fine-tune the light in **Adjust**. Skip any step you don’t need. New photos start without a frame.
 4. Check the pixel dimensions and format in **Export**. Tap **Export photo**, then **Save to Photos** and **Save Image** in the share sheet.
@@ -36,11 +36,11 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 | Indoor portrait | Pair a skin undertone with a subtle Portrait Print filter | Cheeks, lips and white clothing |
 | Neon at night | Start with Night Halation and little extra grain | Small lettering around glowing signs |
 
-The same platform at dusk, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
+The same platform in the afternoon, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
 
 <table>
 <tr><th width="50%">Original</th><th width="50%">Finished</th></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform at dusk after editing, with a darker sky and a pink horizon"></td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform in the afternoon after editing, with a darker sky and a pink horizon"></td></tr>
 </table>
 
 These looks approximate camera and film characteristics. Lighting, in-camera noise reduction and sharpening all affect the result.
@@ -186,7 +186,7 @@ The editor processes photos on your device. Loading the site, fonts and models m
 
 Before posting, review **Write location** in **Export** and look for visible place names or dates. Hiding frame text does not strip location metadata.
 
-EN906 maintains Frame 930: Photo studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation, LaMa for local fills and reflection-removal (includes DINOv3) for glass. Components, models and fonts keep their respective licenses.
+EN906 maintains Frame 930: Photo Studio, which builds on Photo Retune’s image processing. Components include exifr for camera metadata, Real-ESRGAN for zoom detail, Depth Anything V2 Small for depth estimation, LaMa for local fills and reflection-removal (includes DINOv3) for glass. Components, models and fonts keep their respective licenses.
 
 [Privacy](https://luma-en906.idealhymn4096.chatgpt.site/privacy.html#english) · [Components and licenses](https://luma-en906.idealhymn4096.chatgpt.site/licenses.html) · [Report an issue](https://github.com/EN906/frame-930-photo-studio/issues)
 
