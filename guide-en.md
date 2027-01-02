@@ -36,11 +36,11 @@ Start with a single photo or jump straight to a tool. On a narrow screen, swipe 
 | Indoor portrait | Pair a skin undertone with a subtle Portrait Print filter | Cheeks, lips and white clothing |
 | Neon at night | Start with Night Halation and little extra grain | Small lettering around glowing signs |
 
-The same platform at dusk, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
+The same platform in the afternoon, with the original on the left. On the right the sky is slightly darker, which brings out the pink and orange near the horizon.
 
 <table>
 <tr><th width="50%">Original</th><th width="50%">Finished</th></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform at dusk after editing, with a darker sky and a pink horizon"></td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="Platform in the afternoon after editing, with a darker sky and a pink horizon"></td></tr>
 </table>
 
 These looks approximate camera and film characteristics. Lighting, in-camera noise reduction and sharpening all affect the result.

@@ -36,11 +36,11 @@
 | 室內人像 | 「膚色底調」搭配低強度「人像負片」 | 臉頰、嘴唇與白衣是否自然 |
 | 夜間霓虹 | 試「夜燈柔暈」，先少加顆粒 | 招牌細字是否被光暈蓋過 |
 
-同一張傍晚月台，左邊是原圖。右邊把天空稍微壓暗，讓地平線的粉橘色更明顯。
+同一張午後月台，左邊是原圖。右邊把天空稍微壓暗，讓地平線的粉橘色更明顯。
 
 <table>
 <tr><th width="50%">原圖</th><th width="50%">成品</th></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="傍晚月台原圖"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="傍晚月台成品，天空較暗、地平線偏粉橘"></td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="320" alt="午後月台原圖"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="320" alt="午後月台成品，天空較暗、地平線偏粉橘"></td></tr>
 </table>
 
 這些效果模擬相機和底片的視覺特徵，拍攝光線、手機原有的降噪與銳化都會影響結果。

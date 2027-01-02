@@ -25,8 +25,8 @@ Originals on the left, finished in Luma on the right. Tap a photo to see it larg
 <tr><td colspan="2"><b>夜間燈光</b>　最亮的幾處加上星芒。配 CCD 相框。<br><b>Night lights.</b> Starbursts on the brightest lights, in the CCD frame.</td></tr>
 <tr><td width="50%" align="center"><img src="images/train-before.jpg" width="400" alt="高鐵列車原圖 · High speed train before editing"></td><td width="50%" align="center"><img src="images/train-after.jpg" width="400" alt="高鐵列車成品 · High speed train after editing"></td></tr>
 <tr><td colspan="2"><b>高鐵列車</b>　灰白的天空壓暗一點，帶出淡淡的粉色。<br><b>High speed train.</b> The pale sky is slightly darker, with a hint of pink.</td></tr>
-<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="傍晚月台原圖 · Platform at dusk before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="傍晚月台成品 · Platform at dusk after editing"></td></tr>
-<tr><td colspan="2"><b>傍晚月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform at dusk.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
+<tr><td width="50%" align="center"><img src="images/platform-before.jpg" width="300" alt="午後月台原圖 · Platform in the afternoon before editing"></td><td width="50%" align="center"><img src="images/platform-after.jpg" width="300" alt="午後月台成品 · Platform in the afternoon after editing"></td></tr>
+<tr><td colspan="2"><b>午後月台</b>　天空稍微壓暗，地平線的粉橘色更明顯。<br><b>Platform in the afternoon.</b> A slightly darker sky, with more pink and orange near the horizon.</td></tr>
 <tr><td width="50%" align="center"><img src="images/tracks-before.jpg" width="300" alt="霧中軌道原圖 · Tracks in fog before editing"></td><td width="50%" align="center"><img src="images/tracks-after.jpg" width="300" alt="霧中軌道成品 · Tracks in fog after editing"></td></tr>
 <tr><td colspan="2"><b>霧中軌道</b>　偏藍的天空調回灰白。下方是在「水面」加上的合成倒影。<br><b>Tracks in fog.</b> The blue cast is gone. The reflection is synthetic, added in Water.</td></tr>
 <tr><td width="50%" align="center"><img src="images/taipei-101-before.jpg" width="300" alt="台北 101原圖 · Taipei 101 before editing"></td><td width="50%" align="center"><img src="images/taipei-101-after.jpg" width="300" alt="台北 101成品 · Taipei 101 after editing"></td></tr>
@@ -107,6 +107,7 @@ Android 安裝檔會放在 [Releases](https://github.com/EN906/luma-studio/relea
 
 ### 版本紀錄
 
+- **1.4.1**　2027-01-01　自動星芒會找到更多路燈和燈泡，仍會略過長方形窗戶。
 - **1.4.0**　2027-01-01　配方可以匯出和匯入。極暗的夜空套用濾鏡後不再偏綠。自動星芒會略過長方形窗戶。
 - **1.2.0**　2026-12-29　「水面」從「修復」移出，成為獨立分頁。還原修復時會保留水面圖層。
 - **1.1**　2026-12-28　以 Luma 映室的名稱公開，附中英文使用說明。
@@ -195,6 +196,7 @@ Android builds are posted in [Releases](https://github.com/EN906/luma-studio/rel
 
 ### Version history
 
+- **1.4.1**, January 1, 2027. Automatic starbursts find more street lights and bulbs, and still skip rectangular windows.
 - **1.4.0**, January 1, 2027. Recipes can be exported and imported. Very dark skies no longer turn green under a filter. Automatic starbursts skip rectangular windows.
 - **1.2.0**, December 29, 2026. Water moved out of Fix and became its own tab. Resetting repairs leaves the water layers in place.
 - **1.1**, December 28, 2026. First release under the Luma Studio name, with guides in Chinese and English.
